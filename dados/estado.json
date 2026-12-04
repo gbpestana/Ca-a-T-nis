@@ -27,12 +27,12 @@
       "minimo_em": "2026-10-17T10:17-03:00"
     },
     "Air Force 1": {
-      "leituras": 63,
+      "leituras": 64,
       "minimo": 549.99,
       "minimo_em": "2026-11-02T23:00-03:00"
     },
     "Jordan 4": {
-      "leituras": 30,
+      "leituras": 31,
       "minimo": 649.99,
       "minimo_em": "2026-11-25T17:14-03:00"
     }
@@ -301,11 +301,6 @@
       "desde": "2026-11-25T17:14-03:00"
     },
     "https://www.authenticfeet.com.br/tenis-nike-air-force-1-07-masculino-ir559-9-100/p": {
-      "preco": 549.99,
-      "alvo": "Air Force 1",
-      "desde": "2026-11-25T17:14-03:00"
-    },
-    "https://www.authenticfeet.com.br/tenis-nike-air-force-1-07-masculino-ih169-8-200/p": {
       "preco": 549.99,
       "alvo": "Air Force 1",
       "desde": "2026-11-25T17:14-03:00"
