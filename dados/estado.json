@@ -27,12 +27,12 @@
       "minimo_em": "2026-10-17T10:17-03:00"
     },
     "Air Force 1": {
-      "leituras": 62,
+      "leituras": 63,
       "minimo": 549.99,
       "minimo_em": "2026-11-02T23:00-03:00"
     },
     "Jordan 4": {
-      "leituras": 29,
+      "leituras": 30,
       "minimo": 649.99,
       "minimo_em": "2026-11-25T17:14-03:00"
     }
@@ -141,6 +141,10 @@
     "https://www.promobit.com.br/oferta/nike-sb-air-force-1-yuto-38-3283884/": {
       "preco": 539.99,
       "data": "2026-12-02T05:17:51.063265-03:00"
+    },
+    "https://www.authenticfeet.com.br/tenis-nike-air-force-1-07-masculino-im805-6-220/p": {
+      "preco": 599.99,
+      "data": "2026-12-04T06:02:07.221035-03:00"
     }
   },
   "pendentes": [],
@@ -316,17 +320,7 @@
       "alvo": "Air Force 1",
       "desde": "2026-11-25T17:14-03:00"
     },
-    "https://www.authenticfeet.com.br/tenis-nike-air-force-1-07-masculino-im805-6-220/p": {
-      "preco": 599.99,
-      "alvo": "Air Force 1",
-      "desde": "2026-11-25T17:14-03:00"
-    },
     "https://www.artwalk.com.br/tenis-nike-air-force-1-07-lv8-masculino-ii154-9-001/p": {
-      "preco": 649.99,
-      "alvo": "Air Force 1",
-      "desde": "2026-11-25T17:14-03:00"
-    },
-    "https://www.authenticfeet.com.br/tenis-nike-air-force-1-07-lv8-masculino-ii154-9-001/p": {
       "preco": 649.99,
       "alvo": "Air Force 1",
       "desde": "2026-11-25T17:14-03:00"
