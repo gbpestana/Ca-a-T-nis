@@ -27,12 +27,12 @@
       "minimo_em": "2026-10-17T10:17-03:00"
     },
     "Air Force 1": {
-      "leituras": 67,
+      "leituras": 68,
       "minimo": 549.99,
       "minimo_em": "2026-11-02T23:00-03:00"
     },
     "Jordan 4": {
-      "leituras": 34,
+      "leituras": 35,
       "minimo": 649.99,
       "minimo_em": "2026-11-25T17:14-03:00"
     }
@@ -120,7 +120,7 @@
     },
     "https://www.authenticfeet.com.br/tenis-nike-air-force-1-07-wb-masculino-cj917-9-001/p": {
       "preco": 599.99,
-      "data": "2026-11-26T01:29:28.563801-03:00"
+      "data": "2026-12-06T15:54:04.727835-03:00"
     },
     "https://www.promobit.com.br/oferta/tenis-nike-air-force-1-07-lv8-summer-masculino-3248536/": {
       "preco": 509.0,
@@ -145,6 +145,10 @@
     "https://www.authenticfeet.com.br/tenis-nike-air-force-1-07-masculino-im805-6-220/p": {
       "preco": 599.99,
       "data": "2026-12-04T06:02:07.221035-03:00"
+    },
+    "https://www.promobit.com.br/oferta/tenis-nike-air-force-1-07-se-3294269/": {
+      "preco": 429.0,
+      "data": "2026-12-06T15:54:04.727835-03:00"
     }
   },
   "pendentes": [],
@@ -324,11 +328,6 @@
       "preco": 649.99,
       "alvo": "Air Force 1",
       "desde": "2026-11-25T17:14-03:00"
-    },
-    "https://www.authenticfeet.com.br/tenis-nike-air-force-1-07-wb-masculino-cj917-9-001/p": {
-      "preco": 599.99,
-      "alvo": "Air Force 1",
-      "desde": "2026-11-27T16:40-03:00"
     },
     "https://www.artwalk.com.br/tenis-nike-air-force-1-07-ncps-masculino-fz359-2-259/p": {
       "preco": 549.99,
