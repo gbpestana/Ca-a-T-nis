@@ -27,12 +27,12 @@
       "minimo_em": "2026-10-17T10:17-03:00"
     },
     "Air Force 1": {
-      "leituras": 69,
+      "leituras": 70,
       "minimo": 549.99,
       "minimo_em": "2026-11-02T23:00-03:00"
     },
     "Jordan 4": {
-      "leituras": 36,
+      "leituras": 37,
       "minimo": 649.99,
       "minimo_em": "2026-11-25T17:14-03:00"
     }
@@ -149,10 +149,14 @@
     "https://www.promobit.com.br/oferta/tenis-nike-air-force-1-07-se-3294269/": {
       "preco": 429.0,
       "data": "2026-12-06T15:54:04.727835-03:00"
+    },
+    "https://www.promobit.com.br/oferta/tenis-nike-air-force-1-apos07-lv8-sport-masculino-3299891/": {
+      "preco": 581.39,
+      "data": "2026-12-07T21:04:07.439554-03:00"
     }
   },
   "pendentes": [],
-  "ultimo_resumo": "2026-11-30",
+  "ultimo_resumo": "2026-12-07",
   "esgotados": {
     "https://www.artwalk.com.br/tenis-vans-mte-crosspath-xc-masculino-d5vem-q-900/p": {
       "preco": 569.99,
@@ -373,6 +377,11 @@
       "preco": 599.99,
       "alvo": "Air Force 1",
       "desde": "2026-12-06T00:32-03:00"
+    },
+    "https://www.artwalk.com.br/tenis-nike-air-force-1-07-lv8-masculino-ir589-6-030/p": {
+      "preco": 549.99,
+      "alvo": "Air Force 1",
+      "desde": "2026-12-07T21:04-03:00"
     }
   }
 }
