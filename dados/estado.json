@@ -27,12 +27,12 @@
       "minimo_em": "2026-10-17T10:17-03:00"
     },
     "Air Force 1": {
-      "leituras": 72,
+      "leituras": 73,
       "minimo": 549.99,
       "minimo_em": "2026-11-02T23:00-03:00"
     },
     "Jordan 4": {
-      "leituras": 39,
+      "leituras": 40,
       "minimo": 649.99,
       "minimo_em": "2026-11-25T17:14-03:00"
     }
@@ -100,7 +100,7 @@
     },
     "https://www.artwalk.com.br/tenis-jordan-tatum-4-se-masculino-ii380-5-300/p": {
       "preco": 779.99,
-      "data": "2026-12-02T05:17:51.063265-03:00"
+      "data": "2026-12-09T22:08:14.692578-03:00"
     },
     "https://www.artwalk.com.br/tenis-jordan-luka-4-gone-masculino-ib790-3-100/p": {
       "preco": 799.99,
@@ -108,7 +108,7 @@
     },
     "https://www.artwalk.com.br/tenis-air-jordan-4-retro-masculino-fq813-8-600/p": {
       "preco": 1169.99,
-      "data": "2026-12-02T05:17:51.063265-03:00"
+      "data": "2026-12-09T22:08:14.692578-03:00"
     },
     "https://www.promobit.com.br/oferta/tenis-nike-air-force-1-07-masculino-3224951/": {
       "preco": 450.0,
@@ -153,10 +153,14 @@
     "https://www.promobit.com.br/oferta/tenis-nike-air-force-1-apos07-lv8-sport-masculino-3299891/": {
       "preco": 581.39,
       "data": "2026-12-07T21:04:07.439554-03:00"
+    },
+    "https://www.promobit.com.br/oferta/tenis-jordan-luka-4-masculina-3308540/": {
+      "preco": 474.99,
+      "data": "2026-12-09T22:08:14.692578-03:00"
     }
   },
   "pendentes": [],
-  "ultimo_resumo": "2026-12-08",
+  "ultimo_resumo": "2026-12-09",
   "esgotados": {
     "https://www.artwalk.com.br/tenis-vans-mte-crosspath-xc-masculino-d5vem-q-900/p": {
       "preco": 569.99,
