@@ -1,8 +1,8 @@
 {
-  "data": "2026-12-12T00:46-03:00",
-  "ofertas": 40,
+  "data": "2026-12-12T23:23-03:00",
+  "ofertas": 39,
   "por_loja": {
-    "artwalk": 24,
+    "artwalk": 23,
     "authentic-feet": 14,
     "fila": 0,
     "magic-feet": 0,
@@ -13,7 +13,7 @@
     "promobit": 0,
     "promobit:Nike": 2
   },
-  "imediatos": 1,
+  "imediatos": 0,
   "pendentes_para_resumo": 0,
   "erros": []
 }
