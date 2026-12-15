@@ -27,12 +27,12 @@
       "minimo_em": "2026-10-17T10:17-03:00"
     },
     "Air Force 1": {
-      "leituras": 77,
+      "leituras": 78,
       "minimo": 549.99,
       "minimo_em": "2026-11-02T23:00-03:00"
     },
     "Jordan 4": {
-      "leituras": 44,
+      "leituras": 45,
       "minimo": 649.99,
       "minimo_em": "2026-11-25T17:14-03:00"
     }
@@ -395,6 +395,11 @@
       "preco": 599.99,
       "alvo": "Air Force 1",
       "desde": "2026-12-12T00:46-03:00"
+    },
+    "https://www.artwalk.com.br/tenis-nike-air-force-1-07-wb-masculino-cj917-9-200/p": {
+      "preco": 649.99,
+      "alvo": "Air Force 1",
+      "desde": "2026-12-15T05:00-03:00"
     }
   }
 }
