@@ -27,12 +27,12 @@
       "minimo_em": "2026-10-17T10:17-03:00"
     },
     "Air Force 1": {
-      "leituras": 79,
+      "leituras": 80,
       "minimo": 549.99,
       "minimo_em": "2026-11-02T23:00-03:00"
     },
     "Jordan 4": {
-      "leituras": 46,
+      "leituras": 47,
       "minimo": 649.99,
       "minimo_em": "2026-11-25T17:14-03:00"
     }
@@ -161,6 +161,10 @@
     "https://www.promobit.com.br/oferta/tenis-nike-air-force-1-07-se-3314485/": {
       "preco": 439.0,
       "data": "2026-12-12T00:46:44.158030-03:00"
+    },
+    "https://www.promobit.com.br/oferta/tenis-nike-air-force-1-07-se-3329997/": {
+      "preco": 449.0,
+      "data": "2026-12-16T17:04:00.227415-03:00"
     }
   },
   "pendentes": [],
@@ -360,11 +364,6 @@
       "preco": 899.99,
       "alvo": "Air Force 1",
       "desde": "2026-11-30T20:44-03:00"
-    },
-    "https://www.authenticfeet.com.br/tenis-nike-air-force-1-07-lv8-masculino-hq203-7-200/p": {
-      "preco": 649.99,
-      "alvo": "Air Force 1",
-      "desde": "2026-12-02T05:17-03:00"
     },
     "https://www.authenticfeet.com.br/tenis-nike-air-force-1-07-ncps-masculino-fz359-2-259/p": {
       "preco": 549.99,
