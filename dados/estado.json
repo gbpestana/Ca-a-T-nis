@@ -27,12 +27,12 @@
       "minimo_em": "2026-10-17T10:17-03:00"
     },
     "Air Force 1": {
-      "leituras": 81,
+      "leituras": 82,
       "minimo": 549.99,
       "minimo_em": "2026-11-02T23:00-03:00"
     },
     "Jordan 4": {
-      "leituras": 48,
+      "leituras": 49,
       "minimo": 649.99,
       "minimo_em": "2026-11-25T17:14-03:00"
     }
@@ -405,15 +405,15 @@
       "alvo": "Air Force 1",
       "desde": "2026-12-16T01:52-03:00"
     },
-    "https://www.authenticfeet.com.br/tenis-nike-air-force-1-07-lv8-masculino-ir095-1-003/p": {
-      "preco": 899.99,
-      "alvo": "Air Force 1",
-      "desde": "2026-12-16T23:52-03:00"
-    },
     "https://www.artwalk.com.br/tenis-air-jordan-4-retro-masculino-fq813-8-600/p": {
       "preco": 1169.99,
       "alvo": "Jordan 4",
       "desde": "2026-12-16T23:52-03:00"
+    },
+    "https://www.authenticfeet.com.br/tenis-nike-air-force-1-07-lv8-masculino-ii154-9-100/p": {
+      "preco": 649.99,
+      "alvo": "Air Force 1",
+      "desde": "2026-12-17T13:57-03:00"
     }
   }
 }
